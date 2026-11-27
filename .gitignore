@@ -1,0 +1,31 @@
+# Binaries
+/netforge
+/backend
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test & coverage
+*.test
+*.out
+coverage.html
+coverage.txt
+*.coverprofile
+
+# Go workspace / build cache
+/bin/
+/dist/
+/vendor/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
